@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deterministic capacity, cost, and delivery analytics for logistics shipments.">
+  <title>Eco Logistics Analytics Engine</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#e8f1f8;background:#08121c;color-scheme:dark}body{margin:0}main{max-width:860px;margin:0 auto;padding:56px 24px}header,.panel{padding:28px;border:1px solid #244253;border-radius:16px;background:#10212c}h1{font-size:clamp(2rem,6vw,3.4rem);margin:0 0 12px;color:#75e0bd}p,li{line-height:1.65;color:#c2d3dc}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0}.metric{padding:18px;border-radius:12px;background:#17303b}.metric strong{display:block;color:#a6f1d8;margin-bottom:6px}a{color:#75e0bd}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p>Go ? offline ? deterministic</p>
+    <h1>Eco Logistics Analytics Engine</h1>
+    <p>Turn validated shipment records into reproducible fleet-capacity, cost, and on-time delivery metrics.</p>
+  </header>
+  <section class="metrics" aria-label="Analytics provided">
+    <article class="metric"><strong>Capacity</strong><span>Totals, unused capacity, and utilization rate.</span></article>
+    <article class="metric"><strong>Cost</strong><span>Total spend and average shipment cost in integer cents.</span></article>
+    <article class="metric"><strong>Delivery</strong><span>On-time and late counts plus the on-time rate.</span></article>
+  </section>
+  <section class="panel">
+    <h2>Designed for repeatable results</h2>
+    <p>Inputs are checked for invalid loads, duplicate shipment IDs, and overflowing totals. Aggregation requires no external services and is independent of record order.</p>
+    <p><a href="architecture.md">Read the architecture and metric definitions</a> ? <a href="https://github.com/simoouahbiGHALINOA/eco-logistics-analytics-engine">Source on GitHub</a></p>
+    <p>Run locally: <code>go run ./cmd/demo</code></p>
+  </section>
+</main>
+</body>
+</html>
